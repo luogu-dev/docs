@@ -21,3 +21,4 @@ yarn-error.log*
 
 .trae
 .agents
+.claude
