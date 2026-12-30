@@ -21,6 +21,7 @@ sidebar_position: 1
 - [奖项认证功能说明](./account/award-certify-oi.md)
 - [比赛等级分功能说明](./account/elo-ranking.md)
 - [咕值功能说明](./account/guzhi.md)
+- [体力系统](./account/stamina.md)
 - [账号注销须知](./account/deletion.md)
 
 ## 题库与题目
@@ -30,7 +31,6 @@ sidebar_position: 1
 - [题目功能说明](./problem/index.md)
 - [查找题目功能说明](./problem/search.md)
 - [在线评测功能说明](./problem/judging.md)
-- [体力系统](./problem/stamina.md)
 
 ## 题单
 

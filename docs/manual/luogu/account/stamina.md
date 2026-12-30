@@ -1,5 +1,5 @@
 ---
-sidebar_position: 1.5
+sidebar_position: 2.5
 ---
 
 # 体力系统
@@ -30,8 +30,8 @@ sidebar_position: 1.5
 
 体力系统分别设有 **5 小时**和**一周**两个时间维度的配额限制。用户的体力上限与以下因素有关：
 
-- **用户名颜色等级**：颜色等级越高，评测配额越多，详见[咕值系统](../account/guzhi.md)。
-- **奖项等级**：奖项等级越高，评测配额越多，详见[奖项认证](../account/award-certify-oi.md)和 [ICPC/CCPC 奖项认证](../account/award-certify-cpc.md)。
+- **用户名颜色等级**：颜色等级越高，评测配额越多，详见[咕值系统](./guzhi.md)。
+- **奖项等级**：奖项等级越高，评测配额越多，详见[奖项认证](./award-certify-oi.md)和 [ICPC/CCPC 奖项认证](./award-certify-cpc.md)。
 - **洛谷付费会员**：付费会员功能上线后，会员将享有更多的评测配额，并可获得额外的体力重置卡。
 
 体力耗尽后，可以通过以下方式重置体力：
@@ -58,4 +58,4 @@ sidebar_position: 1.5
 
 ## 相关链接
 
-- [在线评测](./judging.md)
+- [在线评测](../problem/judging.md)
