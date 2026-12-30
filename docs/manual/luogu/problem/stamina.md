@@ -59,4 +59,3 @@ sidebar_position: 1.5
 ## 相关链接
 
 - [在线评测](./judging.md)
-- [新版评测机上线公告与体力系统功能预告](https://www.luogu.com.cn/discuss/1462452)
