@@ -30,6 +30,7 @@ sidebar_position: 1
 - [题目功能说明](./problem/index.md)
 - [查找题目功能说明](./problem/search.md)
 - [在线评测功能说明](./problem/judging.md)
+- [体力系统](./problem/stamina.md)
 
 ## 题单
 
